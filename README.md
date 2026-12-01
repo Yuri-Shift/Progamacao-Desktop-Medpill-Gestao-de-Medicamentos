@@ -1,7 +1,7 @@
 # 💊 Medpill — Gestão de Medicamentos
 
 <p align="center">
-  Aplicação desktop desenvolvida para o controle, cadastro e gerenciamento eficiente de medicamentos, estoque e validades.
+  Aplicação desktop desenvolvida para o controle, cadastro e gerenciamento eficiente de administração de medicamentos pessoal.
 </p>
 
 <h2 align="center">
