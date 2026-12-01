@@ -1,0 +1,268 @@
+{
+  "pessoas": [
+    {
+      "id": 1,
+      "nome": "Maria Silva",
+      "email": "maria@email.com",
+      "idade": 65,
+      "sexo": "FEMININO"
+    },
+    {
+      "id": 2,
+      "nome": "João Santos",
+      "email": "joao@email.com",
+      "idade": 52,
+      "sexo": "MASCULINO"
+    },
+    {
+      "id": 3,
+      "nome": "Ricardo da Silva",
+      "email": "ricardosilva@gmail.com",
+      "idade": 55,
+      "sexo": "NAO_BINARIO"
+    },
+    {
+      "id": 4,
+      "nome": "Ana Oliveira",
+      "email": "ana.oliveira@email.com",
+      "idade": 34,
+      "sexo": "FEMININO"
+    },
+    {
+      "id": 5,
+      "nome": "Carlos Eduardo Souza",
+      "email": "carlos.souza@provedor.com.br",
+      "idade": 71,
+      "sexo": "MASCULINO"
+    },
+    {
+      "id": 6,
+      "nome": "Fernanda Costa",
+      "email": "fercosta@email.com",
+      "idade": 28,
+      "sexo": "FEMININO"
+    },
+    {
+      "id": 7,
+      "nome": "Alex Ferreira",
+      "email": "alex.ferreira@email.com",
+      "idade": 41,
+      "sexo": "NAO_BINARIO"
+    },
+    {
+      "id": 8,
+      "nome": "Roberto Almeida",
+      "email": "roberto.almeida@email.com",
+      "idade": 60,
+      "sexo": "MASCULINO"
+    },
+    {
+      "id": 10,
+      "nome": "Lucas Pereira",
+      "email": "lucas.pereira@email.com",
+      "idade": 19,
+      "sexo": "MASCULINO"
+    },
+    {
+      "id": 11,
+      "nome": "Maria Antonieta da Silva",
+      "email": "Mariaatt@gmail.com",
+      "idade": 72,
+      "sexo": "FEMININO"
+    }
+  ],
+  "medicamentos": [
+    {
+      "id": 1,
+      "nomeComercial": "Losartana",
+      "principioAtivo": "Losartana Potássica",
+      "dosagem": "50mg",
+      "medicamentoSimilar": "Aradois"
+    },
+    {
+      "id": 2,
+      "nomeComercial": "Tylenol",
+      "principioAtivo": "Paracetamol",
+      "dosagem": "750mg",
+      "medicamentoSimilar": ""
+    },
+    {
+      "id": 3,
+      "nomeComercial": "Genérico",
+      "principioAtivo": "Dipirona",
+      "dosagem": "500mg",
+      "medicamentoSimilar": ""
+    },
+    {
+      "id": 4,
+      "nomeComercial": "Glifage",
+      "principioAtivo": "Cloridrato de Metformina",
+      "dosagem": "850mg",
+      "medicamentoSimilar": "Dimefor"
+    },
+    {
+      "id": 5,
+      "nomeComercial": "Neosaldina",
+      "principioAtivo": "Dipirona, Mucato de Isometepteno e Cafeína",
+      "dosagem": "300mg/30mg/30mg",
+      "medicamentoSimilar": "Neosaldor"
+    },
+    {
+      "id": 6,
+      "nomeComercial": "Amoxil",
+      "principioAtivo": "Amoxicilina",
+      "dosagem": "500mg",
+      "medicamentoSimilar": "Amoximed"
+    },
+    {
+      "id": 7,
+      "nomeComercial": "Puran T4",
+      "principioAtivo": "Levotiroxina Sódica",
+      "dosagem": "50mcg",
+      "medicamentoSimilar": "Euthyrox"
+    },
+    {
+      "id": 8,
+      "nomeComercial": "Allegra",
+      "principioAtivo": "Cloridrato de Fexofenadina",
+      "dosagem": "120mg",
+      "medicamentoSimilar": "Fexodane"
+    },
+    {
+      "id": 9,
+      "nomeComercial": "Omeprazol",
+      "principioAtivo": "Omeprazol",
+      "dosagem": "20mg",
+      "medicamentoSimilar": "Peprazol"
+    },
+    {
+      "id": 10,
+      "nomeComercial": "Advil",
+      "principioAtivo": "Ibuprofeno",
+      "dosagem": "400mg",
+      "medicamentoSimilar": ""
+    }
+  ],
+  "usos": [
+    {
+      "id": 1,
+      "pessoa": {
+        "id": 1,
+        "nome": "Maria Silva",
+        "email": "maria@email.com",
+        "idade": 65,
+        "sexo": "FEMININO"
+      },
+      "medicamento": {
+        "id": 1,
+        "nomeComercial": "Losartana",
+        "principioAtivo": "Losartana Potássica",
+        "dosagem": "50mg",
+        "medicamentoSimilar": "Aradois"
+      },
+      "horarioInicio": "19:25",
+      "periodicidade": "DOZE_HORAS",
+      "dataCadastro": "2026-11-23T18:55:48.655-04:00"
+    },
+    {
+      "id": 2,
+      "pessoa": {
+        "id": 2,
+        "nome": "João Santos",
+        "email": "joao@email.com",
+        "idade": 52,
+        "sexo": "MASCULINO"
+      },
+      "medicamento": {
+        "id": 2,
+        "nomeComercial": "Tylenol",
+        "principioAtivo": "Paracetamol",
+        "dosagem": "750mg",
+        "medicamentoSimilar": ""
+      },
+      "horarioInicio": "08:00",
+      "periodicidade": "OITO_HORAS",
+      "dataCadastro": "2026-11-23T18:55:48.655-04:00"
+    },
+    {
+      "id": 3,
+      "pessoa": {
+        "id": 3,
+        "nome": "Ricardo da Silva",
+        "email": "ricardosilva@gmail.com",
+        "idade": 55,
+        "sexo": "NAO_BINARIO"
+      },
+      "medicamento": {
+        "id": 10,
+        "nomeComercial": "Advil",
+        "principioAtivo": "Ibuprofeno",
+        "dosagem": "400mg",
+        "medicamentoSimilar": "Alivium"
+      },
+      "horarioInicio": "19:00",
+      "periodicidade": "SEIS_HORAS",
+      "dataCadastro": "2026-11-23T18:58:29.207-04:00"
+    },
+    {
+      "id": 4,
+      "pessoa": {
+        "id": 10,
+        "nome": "Lucas Pereira",
+        "email": "lucas.pereira@email.com",
+        "idade": 19,
+        "sexo": "MASCULINO"
+      },
+      "medicamento": {
+        "id": 8,
+        "nomeComercial": "Allegra",
+        "principioAtivo": "Cloridrato de Fexofenadina",
+        "dosagem": "120mg",
+        "medicamentoSimilar": "Fexodane"
+      },
+      "horarioInicio": "20:45",
+      "periodicidade": "SEIS_HORAS",
+      "dataCadastro": "2026-11-23T19:37:25.074-04:00"
+    },
+    {
+      "id": 5,
+      "pessoa": {
+        "id": 8,
+        "nome": "Roberto Almeida",
+        "email": "roberto.almeida@email.com",
+        "idade": 60,
+        "sexo": "MASCULINO"
+      },
+      "medicamento": {
+        "id": 4,
+        "nomeComercial": "Glifage",
+        "principioAtivo": "Cloridrato de Metformina",
+        "dosagem": "850mg",
+        "medicamentoSimilar": "Dimefor"
+      },
+      "horarioInicio": "21:00",
+      "periodicidade": "OITO_HORAS",
+      "dataCadastro": "2026-11-23T19:38:16.352-04:00"
+    },
+    {
+      "id": 6,
+      "pessoa": {
+        "id": 11,
+        "nome": "Maria Antonieta da Silva",
+        "email": "Mariaatt@gmail.com",
+        "idade": 72,
+        "sexo": "FEMININO"
+      },
+      "medicamento": {
+        "id": 10,
+        "nomeComercial": "Advil",
+        "principioAtivo": "Ibuprofeno",
+        "dosagem": "400mg",
+        "medicamentoSimilar": ""
+      },
+      "horarioInicio": "20:30",
+      "periodicidade": "OITO_HORAS",
+      "dataCadastro": "2026-11-30T20:22:45.471-04:00"
+    }
+  ]
+}
